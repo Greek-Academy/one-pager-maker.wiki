@@ -3,9 +3,9 @@ Welcome to the one-page-maker wiki!
 Write English!
 ----
 # Content Rules
-- one-pager-makerは3人の日本人が作っていますが、英語圏での展開を視野に入れています。
-- そのためこのone-pager-makerリポジトリは可能な限り文章を英語で書くように努めています。
-- 特に以下はmustにしています。TopのREADME、gitのコミットコント、Issuesのタイトル、Pull requestsのタイトル、Projectsのタイトル、Wikiの内容
+- one-pager-maker is created by three Japanese people(@tako-t-t-1046, @binnmti, @Harineko0), but we are aiming to expand it into English-speaking countries.
+- This one-pager-maker repository tries to write the text in English as much as possible.
+- In particular, the following must be written in English. Top README, git commit comment, Issues title, Pull requests title, Projects title, Wiki content
 
 # Meeting
 - 日本時間の金曜日の22時に定例ミーティングを行っています。
@@ -17,6 +17,11 @@ Write English!
 - Create Issueは必ずLabelsをつける
 - Create a branchからブランチを作る 「issue-id#issue-title」
 
+
+
+- one-pager-makerは3人の日本人が作っていますが、英語圏での展開を視野に入れています。
+- そのためこのone-pager-makerリポジトリは可能な限り文章を英語で書くように努めています。
+- 特に以下はmustにしています。TopのREADME、gitのコミットコント、Issuesのタイトル、Pull requestsのタイトル、Projectsのタイトル、Wikiの内容
 
 
 # Environmental setting
