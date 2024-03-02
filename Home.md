@@ -1,6 +1,5 @@
 Welcome to the one-page-maker wiki!
 
-Write English!
 ----
 # Content Rules
 - one-pager-maker is created by three Japanese people(@tako-t-t-1046, @binnmti, @Harineko0), but we are aiming to expand it into English-speaking countries.
