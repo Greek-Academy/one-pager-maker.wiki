@@ -6,7 +6,7 @@ Welcome to the one-page-maker wiki!
 - This one-pager-maker repository tries to write the text in English as much as possible.
 - In particular, the following must be written in English
   - [Top README](https://github.com/Greek-Academy/one-pager-maker/blob/main/README.md)
-  - git commit comment
+  - [commit comment](https://github.com/Greek-Academy/one-pager-maker/commits/main/)
   - [Issues title](https://github.com/Greek-Academy/one-pager-maker/issues)
   - [Pull requests title](https://github.com/Greek-Academy/one-pager-maker/pulls)
   - [Projects title](https://github.com/orgs/Greek-Academy/projects/12)
