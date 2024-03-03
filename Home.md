@@ -8,6 +8,7 @@ Welcome to the one-page-maker wiki!
 
 # Meeting
 - Regular meetings are Fridays at 10pm(JST).
+- Minimum number of participants: 2 people
 
 # Projects Driven Development 
 - 全ての作業開始は最初にProjectsのItemを作る
