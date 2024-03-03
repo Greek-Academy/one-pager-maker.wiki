@@ -1,9 +1,9 @@
 # Environmental setting
- - [初めての話し合い(google doc)](https://docs.google.com/document/d/14kPSKfqqil1X6hgMBDiH5gjRkxAuvaPMM8yaD7HWFjE/edit#heading=h.beqz0ajlw8o4)
- - [React×Firebaseでちゃんと開発するときの環境構築手順と解説](https://zenn.dev/tentel/articles/488dd8765fb059)
- - ↑を参考にした（といいつつほぼパクった)。但しnpm→bun
- - Bunの事前[インストール](https://bun.sh/docs/installation)が必要
-   - Windowsの場合は再起動しないとパスが通らない
+ - [Google doc](https://docs.google.com/document/d/14kPSKfqqil1X6hgMBDiH5gjRkxAuvaPMM8yaD7HWFjE/edit#heading=h.beqz0ajlw8o4)
+ - Reference by [React×Firebaseでちゃんと開発するときの環境構築手順と解説](https://zenn.dev/tentel/articles/488dd8765fb059)
+    - npm→bun 
+    - [Bun install](https://bun.sh/docs/installation)
+    - Restart required for Windows
 
 ```cmd
 bun create vite@latest one-page-maker -- --template react-ts
