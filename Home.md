@@ -4,7 +4,7 @@ Welcome to the one-page-maker wiki!
 # Rules
 - one-pager-maker is created by three Japanese people(@tako-t-t-1046, @binnmti, @Harineko0), but we are aiming to expand it into English-speaking countries.
 - This one-pager-maker repository tries to write the text in English as much as possible.
-- In particular, the following must be written in English. Top README, git commit comment, Issues title, Pull requests title, Projects title, Wiki content
+- In particular, the following must be written in English. [Top README](https://github.com/Greek-Academy/one-pager-maker/blob/main/README.md), git commit comment, [Issues title](https://github.com/Greek-Academy/one-pager-maker/issues), [Pull requests title](https://github.com/Greek-Academy/one-pager-maker/pulls), [Projects title](https://github.com/orgs/Greek-Academy/projects/12), [Wiki](https://github.com/Greek-Academy/one-pager-maker/wiki)
 
 # Meeting
 - Regular meetings are Fridays at 10pm(JST).
