@@ -5,7 +5,7 @@ Welcome to the one-page-maker wiki!
 - one-pager-maker is created by three Japanese people([@tako-t-t-1046](https://github.com/tako-t-t-1046), [@binnmti](https://github.com/binnmti), [@Harineko0](https://github.com/Harineko0)), but we are aiming to expand it into English-speaking countries.
 - This one-pager-maker repository tries to write the text in English as much as possible.
 - In particular, the following must be written in English. [Top README](https://github.com/Greek-Academy/one-pager-maker/blob/main/README.md), git commit comment, [Issues title](https://github.com/Greek-Academy/one-pager-maker/issues), [Pull requests title](https://github.com/Greek-Academy/one-pager-maker/pulls), [Projects title](https://github.com/orgs/Greek-Academy/projects/12), [Wiki](https://github.com/Greek-Academy/one-pager-maker/wiki)
-- (https://github.com/Greek-Academy/one-pager-maker/wiki/Projects-Driven-Development)
+- Proceed with [Projects Driven Development](https://github.com/Greek-Academy/one-pager-maker/wiki/Projects-Driven-Development)
 
 # Meeting
 - Regular meetings are Fridays at 10pm(JST).
