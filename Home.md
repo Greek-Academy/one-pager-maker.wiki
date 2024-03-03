@@ -1,13 +1,13 @@
 Welcome to the one-page-maker wiki!
 
 ----
-# Content Rules
+# Rules
 - one-pager-maker is created by three Japanese people(@tako-t-t-1046, @binnmti, @Harineko0), but we are aiming to expand it into English-speaking countries.
 - This one-pager-maker repository tries to write the text in English as much as possible.
 - In particular, the following must be written in English. Top README, git commit comment, Issues title, Pull requests title, Projects title, Wiki content
 
 # Meeting
-- 日本時間の金曜日の22時に定例ミーティングを行っています。
+- Regular meetings are Fridays at 10pm(JST).
 
 # Projects Driven Development 
 - 全ての作業開始は最初にProjectsのItemを作る
