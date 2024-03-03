@@ -11,7 +11,7 @@ Welcome to the one-page-maker wiki!
   - [Pull requests title](https://github.com/Greek-Academy/one-pager-maker/pulls)
   - [Projects title](https://github.com/orgs/Greek-Academy/projects/12)
   -  [Wiki](https://github.com/Greek-Academy/one-pager-maker/wiki)
-- Proceed with [Projects Driven Development](https://github.com/Greek-Academy/one-pager-maker/wiki/Projects-Driven-Development)
+- Proceed with [[Projects Driven Development]]
 
 # Meeting
 - Regular meetings are Fridays at 10pm(JST).
