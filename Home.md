@@ -21,18 +21,18 @@ Welcome to the one-page-maker wiki!
 # Development environment
 [[Environmental setting]]
 ## Frontend
-- TypeScript
-- React
-- Vite
-- bun
-- ESLint
-- Prettier, 
+- [TypeScript](https://www.typescriptlang.org/)
+- [React](https://react.dev/)
+- [Vite](https://vitejs.dev/)
+- [Bun](https://bun.sh/)
+- [ESLint](https://eslint.org/)
+- [Prettier](https://prettier.io/)
 
 ## Cloud
-- Firebase
-- Firestore
-- Hosting
-- Storage
+- [Firebase](https://firebase.google.com/)
+  - [Cloud Firestore](https://firebase.google.com/docs/firestore)
+  - [Hosting](https://firebase.google.com/docs/hosting)
+  - [Cloud Storage](https://firebase.google.com/docs/storage)
 
 ## CI/CD
-- Github Actions
+- [Github Actions](https://docs.github.com/actions)
