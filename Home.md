@@ -1,6 +1,16 @@
 Welcome to the one-page-maker wiki!
 
 ----
+# Frontend
+TypeScript, React, Vite, bun, ESLint, Prettier, 
+
+
+# Cloud
+Firebase, Firestore, Hosting, Storage, 
+
+# CI/CD
+Github Actions
+
 # Rules
 - one-pager-maker is created by three Japanese people([@tako-t-t-1046](https://github.com/tako-t-t-1046), [@binnmti](https://github.com/binnmti), [@Harineko0](https://github.com/Harineko0)), but we are aiming to expand it into English-speaking countries.
 - This one-pager-maker repository tries to write the text in English as much as possible.
