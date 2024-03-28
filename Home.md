@@ -19,6 +19,7 @@ Welcome to the one-page-maker wiki!
 - Minimum number of participants: 2 people
 
 # Development environment
+[[Environmental setting]]
 ## Frontend
 - TypeScript
 - React
