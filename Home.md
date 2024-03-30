@@ -1,6 +1,11 @@
 Welcome to the one-page-maker wiki!
-
 ----
+
+# Member
+- Team Leader And Scrum Master: [@tako-t-t-1046](https://github.com/tako-t-t-1046)
+- Product Owner:  [@binnmti](https://github.com/binnmti)
+- Technical Leader: [@Harineko0](https://github.com/Harineko0)
+
 # Rules
 - one-pager-maker is created by three Japanese people([@tako-t-t-1046](https://github.com/tako-t-t-1046), [@binnmti](https://github.com/binnmti), [@Harineko0](https://github.com/Harineko0)), but we are aiming to expand it into English-speaking countries.
 - This one-pager-maker repository tries to write the text in English as much as possible.
